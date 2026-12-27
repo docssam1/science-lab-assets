@@ -1,1 +1,3 @@
-# science-lab-assets
+# 지필드 사이언스 랩 교재 그림
+
+`textbook/<단원>/` 에 교재 그림이 있어요. 사진 출처는 단원 폴더의 `SOURCES.md`.
